@@ -52,7 +52,8 @@ documents its own limitations rather than only the wins.
 
 Full list: <https://kdd.isti.cnr.it/publications/filter> (matches ORCID, DBLP, Semantic Scholar).
 PhD thesis (open access, CC BY): *Analysis and Routing-Based Mitigation of Vehicular
-Air Pollution Exposure*, Università di Pisa / CNR — URN `etd-08142026-182359`.
+Air Pollution Exposure*, Università di Pisa / CNR — [ETD record](https://etd.adm.unipi.it/t/etd-08142026-182359/)
+(URN `etd-08142026-182359`), [PDF](https://etd.adm.unipi.it/theses/available/etd-08142026-182359/unrestricted/PhD_Thesis_Gurban_Aliyev_PDFA.pdf).
 
 ## Repos
 
