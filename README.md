@@ -44,8 +44,9 @@ documents its own limitations rather than only the wins.
 
 | Paper | Venue |
 |---|---|
-| *Vehicle-Pedestrian Optimization Framework for Exposure-Aware Routing* | [Mobile Networks and Applications 30(1):325–340, 2025](https://doi.org/10.1007/s11036-025-02459-4) (journal); abstract selected for [ISTI News, issue 18, December 2025, pages 21 to 22](https://www.isti.cnr.it/images/pdf/isti-news/IstiNews_2025-12.pdf) |
-| *Optimization of Exposure-Aware Routing for Vehicles and Pedestrians* | [ACM SSTD '25, pp. 119–122](https://doi.org/10.1145/3748777.3748808) — also presented as a **poster at CCS 2025** (Conference on Complex Systems, Siena); poster only, no talk |
+| *Vehicle-Pedestrian Optimization Framework for Exposure-Aware Routing* | [Mobile Networks and Applications 30(3–4):325–340, 2025](https://doi.org/10.1007/s11036-025-02459-4) (journal); abstract selected for [ISTI News, issue 18, December 2025, pages 21 to 22](https://www.isti.cnr.it/images/pdf/isti-news/IstiNews_2025-12.pdf) |
+| *Optimization of Exposure-Aware Routing for Vehicles and Pedestrians* | [ACM SSTD '25, pp. 119–122](https://doi.org/10.1145/3748777.3748808) |
+| *Optimizing Exposure-Aware Routing for Vehicles and Pedestrians* (poster) | [UrbanSys 2025, a satellite event of CCS 2025, Siena, 4 September 2025](https://doi.org/10.13140/RG.2.2.30945.34404) — poster only, no talk |
 | *Exploiting Vehicular Data for Exposure-Aware Pedestrian Routing* | [IEEE MDM 2025, pp. 11–19](https://doi.org/10.1109/MDM65600.2025.00022) |
 | *From GPS Traces to Individual Emission Exposure: A Data-Driven Four-Step Process* | [EAI INTSYS 2024, LNCS 578:64–82](https://doi.org/10.1007/978-3-031-86370-7_5) |
 | *Analysis, Prediction and Mitigation of Exposure to Vehicular Air Pollution* | [SEBD 2023, CEUR WS 3478:674–680](https://ceur-ws.org/Vol-3478/paper13.pdf) |
@@ -59,9 +60,9 @@ Air Pollution Exposure*, Università di Pisa / CNR — [ETD record](https://etd.
 
 | Repo | What it is |
 |---|---|
-| [exawaro](https://github.com/baygaliyev/exawaro) | Exposure-aware routing and behaviour simulation for pedestrians and vehicles on OpenStreetMap networks. Python (`osmnx`, `networkx`, `shapely`). Code from my thesis. MIT licence. |
-| [eide](https://github.com/baygaliyev/eide) | Code for the four-step GPS-trace → emission-exposure process (INTSYS 2024). MIT licence. |
-| [matsim-manchester-flood-heat-routing](https://github.com/baygaliyev/matsim-manchester-flood-heat-routing) | *Fork of upstream MATSim* — my own experiment scripts for flood/heat route choice. |
+| [exawaro](https://github.com/baygaliyev/exawaro) | Exposure-aware routing and behaviour simulation for pedestrians and vehicles on OpenStreetMap networks. Python (`osmnx`, `networkx`, `shapely`). Code from my thesis. MIT licence. Zenodo release: [10.5281/zenodo.24600501](https://doi.org/10.5281/zenodo.24600501). |
+| [eide](https://github.com/baygaliyev/eide) | Code for the four-step GPS-trace → emission-exposure process (INTSYS 2024). MIT licence. Code supplement: [10.5281/zenodo.24568917](https://doi.org/10.5281/zenodo.24568917). |
+| [matsim-manchester-flood-heat-routing-archive](https://github.com/baygaliyev/matsim-manchester-flood-heat-routing-archive) | MATSim post-processing for flood- and heat-aware walking and cycling routes in Greater Manchester, from the Cambridge visit. Public archive; the cleaned-up code for the paper will be released in a separate repo after publication. |
 
 ## Coursework (MSc, University of Pisa)
 
